@@ -176,4 +176,4 @@ Todos los nombres en este documento son tentativos y pueden modificarse durante 
 
 ## Entregables
 
-TBA
+Haciendo a un lado el aspecto Blockchain de la solucion, tambien se tiene que considerar los entregables no Blockchain que permitan a los demas componentes de la solucion el consumir la informacion almacenada en el Blockchain, asi como hacer consultas y actualizaciones a los Tokens ERC721, para esto se tiene contemplado la construccion de una serie de APIs y Oraculos que sirvan como el puente para la transportacion de datos entre los sistemas Offchain y los componentes Blockchain.
