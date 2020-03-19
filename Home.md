@@ -9,7 +9,17 @@ El Tracking o "Monitoreo" es el proceso por el cual se monitorea cada paso en la
 
 ## Antecedentes
 
-La Secretaria de Economia solicito... TBA
+México es un país con gran diversidad ambiental, lo que le permite tener potencial para la agroindustria en diferentes Estados del país. El desarrollo del Centro de Innovación Industrial para Agronegocios de la Región Noroeste (CII), responde a la demanda y necesidades de expansión de mercado y aprendizaje del sector en la región. Además, de tener un gran potencial competitivo y económico.
+
+La agroindustria representa una actividad económica millonaria en la región noroeste de México, conformada por los estados de Sonora, Sinaloa, Baja California, Baja California Sur, Durango y Chihuahua, así como la frontera con EE.UU.  
+
+Debido a su dinamismo, la región noroeste es un polo de atracción para trabajadores de todo el país por su alto grado de organización e infraestructura tecnológica. Lo que se refleja en las diferentes redes de valor, en la existencia de asociaciones de agricultores, asociaciones ganaderas locales y regionales, módulos de riego, sociedades cooperativas, cajas de ahorro, así como la utilización de altas tecnologías en los procesos de cultivo.
+
+El Centro de Innovación Industrial para Agronegocios de la Región Noroeste (CII) está vinculado directamente a las vocaciones estatales de Sinaloa, Sonora y Baja California y Baja California Sur manifestadas en el Mapa de Industrias Clave del INADEM: agroindustrial, logístico y TIC. Así mismo, el CII articulará la oferta tecnológica y la demanda industrial de soluciones y servicios de innovación, empresariales y tecnológicos, para la transformación digital de un sector clave para la región. 
+
+El CII mejorará la eficiencia en el proceso de exportación, analizarán y propondrá mejoras a instrumentar en los procesos para agilizar los trámites y requerimientos de información que deben de presentar los exportadores ante las diversas autoridades, así como la vinculación de normas entre dependencias. Dichas mejoras, permitirán disminuir los costos de operación en que incurren los exportadores, reducir los tiempos de exportación, preservar la cadena de frío, así como incrementar la vida de anaquel de los productos, lo cual redundará en mayores beneficios económicos y mayor bienestar para todos los participantes de la cadena de exportación.
+
+El Centro será un espacio de co-creación para la industria, emprendedores, gobierno y academia del sector agroindustrial, donde se pretende diseñar y desarrollar servicios especializados, a través de infraestructura compartida, capacitaciones especializadas y servicios de inteligencia de negocios basados en la implementación de plataformas, monitoreo de productos, comercialización. Así como de materia sanitaria, procedimental y de cumplimiento normativo, basados en tecnologías blockchain, inteligencia artificial, business intelligence, big data, imágenes satelitales y sistemas de información geográfica, de tal forma que con su integración a través de plataformas tecnológicas, permita dotar de herramientas para mejorar la toma de decisiones de los exportadores y de las asociaciones de productores del sector agroindustrial y generar reconversión de la producción primaria del sector.
 
 ## El Reto
 
@@ -91,6 +101,12 @@ graph TB;
     class C color2;
     class D color2;
 ```
+
+### El QR
+
+Para nuestra solucion se desea utilizar los estandares ya establecidos por la organizacion [GS1](https://www.gs1mexico.org/es/) como base para hacer que la transaccion entre la forma actual de hacer las cosas hacia un tracking activo dentro del blockchain sea lo mas transparente y sencillo posible para todos los actores participando. Ademas de la generacion del QR el cual se creara usando los estandares de GS1, se usaran otras herramientas puestas de manera abierta, publica e internacional como es el uso de:
+
+- PLU Code: Es un codigo numerico de 4 o 5 digitos usado principalmente para el registro de frutas y verduras pertenecientes a un grupo de producto de determinado tamaño y variedad. Tipicamente aparece en la forma de una pequeña etiqueta.
 
 ### El Proceso
 
